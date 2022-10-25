@@ -10,4 +10,4 @@ This project is structured as modules ...
 
 ## Configuration
 
-1. SheXer Configuration 
+- [SheXer's Configuration](https://github.com/dkw-aau/qse/wiki/shexer_config_params)
