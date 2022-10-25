@@ -1,7 +1,8 @@
-# QSE Wiki
 This page contains details of the project such as configurations and implementations details. 
 1. [Project Structure](#Topic-Structure)
 2. [Configuration](#Configuration)
+3. [Shapes Extraction](#Shapes-Extraction)
+4. [Shapes Validation](#Shapes-Validation)
 
 
 ## Project Structure
